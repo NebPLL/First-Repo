@@ -150,6 +150,17 @@ Ich habe einige Speicherprobleme in der Linked List gefunden und behoben. Für e
 - [ ] Entscheiden, mit welcher Datenstruktur ich als Nächstes anfange, und verstehen, wie sie intern funktioniert.
 - [ ] Mit der Basisimplementierung beginnen.
 
+Abwesend
+
+
+### Planung 04.12.2026 
+
+- [x] Feinschliff am Dynamic Array vornehmen.
+- [x] Entscheiden, mit welcher Datenstruktur ich als Nächstes anfange, und verstehen, wie sie intern funktioniert.
+- [x] Mit der Basisimplementierung beginnen.
+
+Reflexion: Ich bin jetzt mit dem Dynamic Array fertig. Als Nächstes habe ich mich für die Hashmap entschieden. Es hat eine Weile gedauert, bis ich die Hashmap verstanden habe. Ich konnte zwar einen einfachen Starter-Code schreiben, bin aber nicht so weit gekommen, wie ich gehofft hatte.
+
 ## Lernperiode Reflexion
 <!--
 Am Ende der Lernperiode schreiben Sie eine Reflexion über die gesamte Lernperiode.
