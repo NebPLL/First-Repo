@@ -161,6 +161,13 @@ Abwesend
 
 Reflexion: Ich bin jetzt mit dem Dynamic Array fertig. Als Nächstes habe ich mich für die Hashmap entschieden. Es hat eine Weile gedauert, bis ich die Hashmap verstanden habe. Ich konnte zwar einen einfachen Starter-Code schreiben, bin aber nicht so weit gekommen, wie ich gehofft hatte.
 
+### Planung 11.12.2026 
+
+- [ ] Hashmap fertig machen.
+- [ ] Hashmap optimierung.
+- [ ] Nächste Data Struktur machen.
+
+
 ## Lernperiode Reflexion
 <!--
 Am Ende der Lernperiode schreiben Sie eine Reflexion über die gesamte Lernperiode.
