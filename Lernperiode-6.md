@@ -163,10 +163,17 @@ Reflexion: Ich bin jetzt mit dem Dynamic Array fertig. Als Nächstes habe ich mi
 
 ### Planung 11.12.2026 
 
-- [ ] Hashmap fertig machen.
-- [ ] Hashmap optimierung.
-- [ ] Nächste Data Struktur machen.
+- [x] Hashmap fertig machen.
+- [x] Hashmap optimierung.
+- [x] Nächste Data Struktur machen.
 
+Reflexion: Die Hashmap ist jetzt fertig und ich habe sie auch optimiert, zum Beispiel beim Umgang mit Kollisionen und beim Vergrössern der Tabelle. Dabei habe ich viel darüber gelernt, wie eine Hashmap intern funktioniert und warum eine gute Hashfunktion so wichtig ist. Danach habe ich mit der vierten Datenstruktur angefangen und die Grundstruktur aufgebaut. Ich bin zufrieden, wie gut ich heute vorangekommen bin, im Vergleich zur letzten Woche.
+
+### Planung 18.12.2026 
+
+- [ ] Die vierte Datenstruktur fertig implementieren.
+- [ ] Alle Datenstrukturen mit Tools auf Memory Leaks und Probleme überprüfen.
+- [ ] Code aufräumen und das Repo dokumentieren.
 
 ## Lernperiode Reflexion
 <!--
